@@ -1,0 +1,309 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wingo Real Time Predictor</title>
+
+  <!-- META PIXEL -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}
+    (window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '1493168312544134');
+    fbq('track', 'PageView');
+  </script>
+
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1493168312544134&ev=PageView&noscript=1"/>
+  </noscript>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .hero{
+      padding:40px 20px;
+      background:
+      linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.95)),
+      url('https://images.unsplash.com/photo-1639322537228-f710d846310a?q=80&w=1400&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      text-align:center;
+    }
+
+    .logo{
+      color:#00ff66;
+      font-size:32px;
+      font-weight:900;
+      margin-bottom:15px;
+    }
+
+    .badge{
+      display:inline-block;
+      padding:10px 20px;
+      border:1px solid #00ff66;
+      border-radius:50px;
+      margin-bottom:25px;
+      color:#00ff66;
+      font-size:14px;
+    }
+
+    h1{
+      font-size:58px;
+      line-height:1.1;
+      margin-bottom:20px;
+      font-weight:900;
+      text-transform:uppercase;
+    }
+
+    h1 span{
+      color:#00ff66;
+    }
+
+    .sub{
+      color:#ddd;
+      font-size:20px;
+      line-height:1.7;
+      margin-bottom:35px;
+    }
+
+    .stats{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:15px;
+      max-width:900px;
+      margin:0 auto 35px;
+    }
+
+    .card{
+      background:#111;
+      border:1px solid rgba(0,255,102,0.4);
+      padding:20px;
+      border-radius:20px;
+      box-shadow:0 0 20px rgba(0,255,102,0.2);
+    }
+
+    .card h2{
+      color:#00ff66;
+      font-size:32px;
+      margin-bottom:10px;
+    }
+
+    .join-btn{
+      display:inline-block;
+      background:#00ff66;
+      color:black;
+      padding:20px 50px;
+      font-size:24px;
+      font-weight:900;
+      border-radius:100px;
+      text-decoration:none;
+      box-shadow:0 0 30px #00ff66;
+      transition:0.3s;
+    }
+
+    .join-btn:hover{
+      transform:scale(1.05);
+      background:white;
+    }
+
+    .proof{
+      padding:70px 20px;
+      text-align:center;
+      background:#050505;
+    }
+
+    .proof h2{
+      font-size:42px;
+      margin-bottom:40px;
+      color:#00ff66;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:25px;
+      border:2px solid #00ff66;
+      box-shadow:0 0 30px rgba(0,255,102,0.3);
+    }
+
+    .bottom{
+      padding:60px 20px;
+      text-align:center;
+      background:#000;
+    }
+
+    .bottom h3{
+      font-size:34px;
+      margin-bottom:20px;
+    }
+
+    footer{
+      padding:25px;
+      text-align:center;
+      color:#777;
+      background:#050505;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+
+      h1{
+        font-size:38px;
+      }
+
+      .sub{
+        font-size:16px;
+      }
+
+      .join-btn{
+        width:100%;
+        font-size:20px;
+      }
+
+      .proof h2{
+        font-size:30px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+
+    <div class="logo">
+      🚀 WINGO REAL TIME PREDICTOR
+    </div>
+
+    <div class="badge">
+      TIRANGA GAMES OFFICIAL PREDICTION COMMUNITY
+    </div>
+
+    <h1>
+      DAILY LIVE SESSION <br>
+      <span>REAL TIME COLOUR</span> <br>
+      PREDICTION
+    </h1>
+
+    <p class="sub">
+      ✅ 100% Trusted Community <br>
+      ✅ High Accuracy Signals <br>
+      ✅ Daily Winning Updates <br>
+      ✅ Live Telegram Sessions
+    </p>
+
+    <div class="stats">
+
+      <div class="card">
+        <h2>4240+</h2>
+        <p>Trusted Members</p>
+      </div>
+
+      <div class="card">
+        <h2>4.7/5.0</h2>
+        <p>Member Rating</p>
+      </div>
+
+      <div class="card">
+        <h2>LIVE</h2>
+        <p>Daily Sessions</p>
+      </div>
+
+    </div>
+
+    <a
+      href="https://t.me/+SYJFSWsWfRMzNzU1"
+      class="join-btn"
+      target="_blank"
+      onclick="trackJoin()"
+    >
+      🚀 JOIN TELEGRAM NOW
+    </a>
+
+  </section>
+
+  <section class="proof">
+
+    <h2>🏆 WINNING PROOF 🏆</h2>
+
+    <div class="gallery">
+
+      <img src="https://i.postimg.cc/NfX5K7L1/IMG-20260529-WA0001.jpg" alt="Proof">
+
+      <img src="https://i.postimg.cc/43zN6v5m/IMG-20260529-WA0002.jpg" alt="Proof">
+
+      <img src="https://i.postimg.cc/rmNnR6Wk/IMG-20260529-WA0003.jpg" alt="Proof">
+
+    </div>
+
+  </section>
+
+  <section class="bottom">
+
+    <h3>
+      Join India's Most Trusted Colour Prediction Community
+    </h3>
+
+    <a
+      href="https://t.me/+SYJFSWsWfRMzNzU1"
+      class="join-btn"
+      target="_blank"
+      onclick="trackJoin()"
+    >
+      🚀 JOIN TELEGRAM NOW
+    </a>
+
+  </section>
+
+  <footer>
+    © 2026 WINGO PREDICTOR COMMUNITY • ALL RIGHTS RESERVED
+  </footer>
+
+  <script>
+
+    function trackJoin(){
+
+      fbq('track', 'Lead');
+
+      fbq('track', 'Subscribe');
+
+      fbq('trackCustom', 'TelegramJoin');
+
+    }
+
+  </script>
+
+</body>
+</html>
+```
